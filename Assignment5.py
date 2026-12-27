@@ -40,7 +40,6 @@ def merge_sort(arr):
             j += 1
             k += 1
 
-
 arr = [28, 17, 44, 5, 10, 81, 11]
 
 merge_sort(arr)#fun call
